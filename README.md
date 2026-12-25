@@ -1,52 +1,44 @@
-Clone_M (Clone Mind) 🧠🇪🇹
+Clone_M (Clone Mind)
 
-Clone Mind is an open-source, local-first autonomous coding and task agent designed to run efficiently on consumer hardware (such as low-VRAM GPUs) while providing native bilingual support for Amharic (in both Ge'ez/Fidel and Latin scripts) and English.
+Local-First Autonomous Coding & Task Agent for Consumer Hardware
+Clone Mind is an open-source, cross-platform AI agent engineered to run efficiently on standard laptops and low-VRAM GPUs. It provides native bilingual comprehension and execution in Amharic (both Ge'ez and Latin scripts) and English without relying on external cloud APIs.
 
-🎯 Mission & Vision
+Architectural Overview
 
-Most modern AI developer tools rely heavily on expensive cloud infrastructure and lack native support for underrepresented languages. Clone Mind bridges this gap by empowering developers, students, and builders in Ethiopia and across the globe to automate workflows, generate code, and manage local tasks offline.
+• Local-First Execution: Connects directly to local inference backends (such as Ollama) for private, offline operation.
+• Bilingual Intelligence: Built from the ground up to process and respond naturally in English and Amharic.
+• Autonomous Tooling: Equipped with safe file system read/write capabilities and terminal command execution (tools.py).
+• Universal Cross-Platform Access: Includes a zero-setup browser interface (index.html) alongside one-click launchers for Windows (start.bat), macOS, and Linux (start.sh).
 
-✨ Key Features
-
-• Local-First Execution: Powered by local LLM backends (such as Ollama) to run smoothly on modest laptops without requiring cloud APIs.
-• Bilingual Understanding: Built to comprehend and respond naturally in both English and Amharic (አማርኛ / Amharic Latin).
-• Autonomous Task & Coding Workflows: Capable of file system operations, terminal execution, and iterative code generation via tools.py.
-• Lightweight & Extensible: Clean Python architecture designed for easy customization and low resource overhead.
-
-🛠️ Quick Start
+Quick Start
 
 
-1. Prerequisites
+1. Browser Interface (Zero Setup)
 
-• Python 3.10+
-• Ollama installed locally with a coding model (e.g., ollama pull qwen2.5-coder)
+Open index.html directly in any modern web browser (Chrome, Edge, Firefox) with Ollama running locally.
 
-2. Installation
+2. One-Click Launchers
+
+• Windows: Double-click start.bat
+• macOS / Linux: Run bash start.sh
+
+3. Python CLI Environment
 
 bash
 git clone https://github.com/dada700/Clone_M.git
 cd Clone_M
 pip install -r requirements.txt
-Use code with caution.
-
-3. Run the Agent
-
-bash
 python agent.py
 Use code with caution.
 
-🚀 Roadmap
+Roadmap
 
-• [x] Core local agent loop & Ollama integration
+• [x] Core local agent loop and Ollama API integration
 • [x] Bilingual prompt routing (Amharic Ge'ez, Amharic Latin, and English)
-• [x] Offline file & terminal tool-calling sandbox (tools.py)
-• [ ] Interactive CLI chat loop with Rich terminal UI
-• [ ] Lightweight local GUI package release
+• [x] File system and terminal tool-calling module (tools.py)
+• [x] Universal zero-dependency Web UI (index.html)
+• [ ] Interactive multi-step planning and memory persistence
 
-🤝 Contributing
+License
 
-Contributions, issues, and feature requests are welcome! Feel free to fork this repository and submit pull requests to help expand local-first AI tooling for underrepresented languages.
-
-📄 License
-
-Distributed under the MIT License. See LICENSE for more information.
+Distributed under the MIT License. See LICENSE for full terms.
